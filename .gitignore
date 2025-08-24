@@ -1,0 +1,21 @@
+# Node
+node_modules
+playwright-report
+test-results
+dist
+
+# Python
+.venv
+__pycache__
+
+# Allure
+allure-report
+reports/allure-results
+reports/allure-report
+
+# VSCode
+.vscode/*.log
+
+# OS
+.DS_Store
+Thumbs.db
